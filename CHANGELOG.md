@@ -1,9 +1,9 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
-- If a game update breaks part of the mod, only that part turns off and the rest keeps working: if holding you still on a roof stops working, you still won't slide off. The log says which part is off, in one line. If the part that stops you sliding breaks, the whole mod turns off cleanly instead of throwing errors.
-- New `DisabledFeatures` setting under `[Debug]`, for testing: turns parts of the mod off by name.
+- **Safer after game updates:** if an update breaks holding you still on a roof, only that part turns off and the log says which, in one line; you still won't slide off. If the part that stops you sliding breaks, the whole mod turns off cleanly instead of throwing errors.
+- **Debug setting:** the new `DisabledFeatures` setting under `[Debug]` turns parts of the mod off by name, for testing.
 - Updated Jotunn to 2.30.3.
 
 ## 1.0.0
