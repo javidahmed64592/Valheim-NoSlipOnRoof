@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- The mod's safety net for game updates no longer wraps the game's item and prefab startup methods, which Jotunn tracks; doing so could drop the game to a few frames a second. Nothing changes in play.
+
 ## 1.1.0
 
 - **Safer after game updates:** if an update breaks holding you still on a roof, only that part turns off and the log says which, in one line; you still won't slide off. If the part that stops you sliding breaks, the whole mod turns off cleanly instead of throwing errors.
