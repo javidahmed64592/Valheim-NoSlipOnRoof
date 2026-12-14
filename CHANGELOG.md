@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Changing `DisabledFeatures` while the game runs now logs a warning that it takes effect when the game restarts.
+
 ## 1.1.1
 
 - The mod's safety net for game updates no longer wraps the game's item and prefab startup methods, which Jotunn tracks; doing so could drop the game to a few frames a second. Nothing changes in play.
