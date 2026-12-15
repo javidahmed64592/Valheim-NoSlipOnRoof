@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.2
 
 - Changing `DisabledFeatures` while the game runs now logs a warning that it takes effect when the game restarts.
 
