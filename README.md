@@ -17,7 +17,7 @@ When you stop on a roof you stay where you are, even on the steepest 67 degree p
 ## Configuration
 
 The settings are in `BepInEx/config/javidahmed64592.nosliponroof.cfg`.
-The only one, `DisabledFeatures` under `[Debug]`, is for testing: it turns parts of the mod off by name. Leave it empty to play normally.
+The only one, `DisabledFeatures` under `[Debug]`, is for testing: it turns parts of the mod off by name. Leave it empty to play normally. It takes effect when the game restarts.
 
 ## Compatibility
 
