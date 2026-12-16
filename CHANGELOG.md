@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The mod's safety net for game updates takes less time each frame. Nothing changes in play.
+
 ## 1.1.2
 
 - Changing `DisabledFeatures` while the game runs now logs a warning that it takes effect when the game restarts.
