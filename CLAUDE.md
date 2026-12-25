@@ -15,6 +15,7 @@ A Valheim mod made with BepInEx, Harmony and Jotunn.
 ```sh
 dotnet build -c Release                             # Needs VALHEIM_DIR and BEPINEX_PROFILE_DIR
 dotnet format --verify-no-changes                   # A build doesn't report every style error that CI does
+devharness --profile Dev check game-checks/roofs.py # Checks in the real game
 ```
 
 The `ci-local` skill runs what CI runs.
